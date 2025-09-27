@@ -1,0 +1,315 @@
+`html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aduunyaa Ammaa - Web SamueL Ephrem</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(120deg, #2c3e50, #34495e);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .menu {
+            display: flex;
+            justify-content: center;
+            background: white;
+            padding: 1rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        
+        .menu-item {
+            padding: 0.8rem 1.5rem;
+            margin: 0 1rem;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(52, 152, 219, 0.3);
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(52, 152, 219, 0.4);
+            background: linear-gradient(135deg, #2980b9, #3498db);
+        }
+        
+        .section {
+            background: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+        }
+        
+        .section-title {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid #3498db;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        
+        .subsection-title {
+            color: #3498db;
+            margin: 1.5rem 0 1rem 0;
+            font-size: 1.4rem;
+            font-weight: 600;
+        }
+        
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .timeline-item {
+            background: linear-gradient(135deg, #ecf0f1, #bdc3c7);
+            padding: 1.5rem;
+            border-radius: 15px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .timeline-year {
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .timeline-event {
+            font-weight: 600;
+            color: #3498db;
+            margin-bottom: 0.5rem;
+        }
+        
+        ul {
+            padding-left: 2rem;
+            margin: 1rem 0;
+        }
+        
+        li {
+            margin-bottom: 0.8rem;
+            position: relative;}
+        
+        li::before {
+            content: "•";
+            color: #3498db;
+            font-weight: bold;
+            position: absolute;
+            left: -1.2rem;
+            font-size: 1.2rem;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #3498db, #2980b9);
+            color: white;
+            padding: 0.2rem 0.5rem;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: #7f8c8d;
+            font-size: 1.1rem;
+            margin-top: 2rem;
+            border-top: 2px solid #ecf0f1;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .menu-item {
+                margin: 0.5rem 0;
+                width: 200px;
+            }
+            
+            .timeline {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Adunyaa Ammaa</h1>
+            <p class="subtitle">Web SamueL Ephrem</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <nav class="menu">
+            <a href="#home" class="menu-item">Home</a>
+            <a href="#history" class="menu-item">Seenaa fi Garaagarummaa</a>
+            <a href="#current" class="menu-item">Haala Adunyaa Amma</a>
+            <a href="#signs" class="menu-item">Mallattoolee Adunyaa Amma</a>
+            <a href="#timeline" class="menu-item">Timeline</a>
+        </nav>
+        
+        <section id="home" class="section">
+            <h2 class="section-title">Welcome to Adunyaa Ammaa</h2>
+            <p>This comprehensive overview explores the journey of human civilization from prehistoric times to the modern digital era, examining current global conditions, and identifying key signs that characterize our contemporary world.</p>
+        </section>
+        
+        <section id="history" class="section">
+            <h2 class="section-title">A. Seenaa fi Garaagarummaa</h2>
+            
+            <h3 class="subsection-title">1. Dhuma durii (Prehistory):</h3>
+            <ul>
+                <li>Namoonni dura jireenya <span class="highlight">hunter-gatherers</span> turan (bosona keessa jiraachu fi nyaata argachuu).</li>
+                <li><span class="highlight">Agriculture (qonna)</span> guddate, bakka jireenya dhaabbataa jalqaban.</li>
+            </ul>
+            
+            <h3 class="subsection-title">2. Civilizations (Bulchiinsa durii):</h3>
+            <ul>
+                <li>Mesopotamia, Egypt, China, India keessa bulchiinsi guddaan uumame.</li>
+                <li>Afaan, seera, teeknoolojii (<span class="highlight">writing, architecture</span>) jalqabe.</li>
+            </ul>
+            
+            <h3 class="subsection-title">3. Middle Ages (800 – 1400):</h3>
+            <ul>
+                <li>Europe keessatti <span class="highlight">castles fi kingdoms</span>; religion guddaa ture.</li>
+                <li>Asia fi Africa keessatti <span class="highlight">commerce fi knowledge</span> guddate.</li>
+            </ul>
+            
+            <h3 class="subsection-title">4. Modern Era (1400 – present):</h3>
+            <ul>
+                <li><span class="highlight">Renaissance, Industrial Revolution</span> fi technology guddate.</li>
+                <li><span class="highlight">Internet, computers, smartphones</span> fi globalization amma addunyaa walqunnamsiisaa jiru.</li>
+            </ul>
+        </section>
+        
+        <section id="current" class="section"><h2 class="section-title">B. Haala Adunyaa Amma</h2>
+            
+            <h3 class="subsection-title">1. Technology (Teknoolojii):</h3>
+            <ul>
+                <li>Komputera, AI, robotics, blockchain fi space exploration.</li>
+            </ul>
+            
+            <h3 class="subsection-title">2. Environment (Naannoo):</h3>
+            <ul>
+                <li>Climate change (qilleensa jijjiiramaa), pollution fi biodiversity loss.</li>
+            </ul>
+            
+            <h3 class="subsection-title">3. Society (Hawaasa):</h3>
+            <ul>
+                <li>Population guddate (<span class="highlight">8 billion ol</span>), urbanization fi mobility guddate.</li>
+                <li>Education, health care fi rights of people irratti xiyyeeffannoo guddaa.</li>
+            </ul>
+            
+            <h3 class="subsection-title">4. Economy (Daldalaa fi Qarshii):</h3>
+            <ul>
+                <li>Globalization → countries wal-hordofuu, trading, currency exchange.</li>
+                <li>Technology fi online platforms galii argamsiisuu danda’u.</li>
+            </ul>
+        </section>
+        
+        <section id="signs" class="section">
+            <h2 class="section-title">2️⃣ Mallattoolee Adunyaa Amma</h2>
+            <ul>
+                <li><span class="highlight">Smartphones & Internet</span>: namoonni addunyaa irraa walqunnamsiisu.</li>
+                <li><span class="highlight">Space exploration</span>: satellites, Mars mission, astronauts.</li>
+                <li><span class="highlight">Renewable energy</span>: solar, wind energy.</li>
+                <li><span class="highlight">AI & Automation</span>: robot fi software hojii namootaa buusuu.</li>
+                <li><span class="highlight">Global issues</span>: climate change, wars, pandemics (COVID-19 fakkeenyaaf).</li>
+            </ul>
+        </section>
+        
+        <section id="timeline" class="section">
+            <h2 class="section-title">3️⃣ Mallattoolee yeroo darbe irraa gara ammaatti</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">Dura (Prehistoric)</div>
+                    <div class="timeline-event">Hunter-gatherers</div>
+                    <div class="timeline-desc">Nyaata argachuu fi qusachuu</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">3000 BC</div>
+                    <div class="timeline-event">Writing & Agriculture</div>
+                    <div class="timeline-desc">Knowledge galmeessuu fi qonna jalqabu</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">Middle Ages</div>
+                    <div class="timeline-event">Castles, Kingdoms</div>
+                    <div class="timeline-desc">Bulchiinsa fi religion irratti hirkachuu</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1700 – 1900</div>
+                    <div class="timeline-event">Industrial Revolution</div>
+                    <div class="timeline-desc">Machines fi factories → technology guddate</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2000 – amma</div>
+                    <div class="timeline-event">Internet, AI, Smartphones</div>
+                    <div class="timeline-desc">Hawaasa walqunnamsiisuu, education & economy digital gochuu</div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2024 Web SamueL Ephrem - Adunyaa Ammaa</p>
+        </div>
+    </footer>
+</body>
+</html>
+`
